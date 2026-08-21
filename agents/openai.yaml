@@ -1,0 +1,7 @@
+interface:
+  display_name: "文档脱敏检查"
+  short_description: "Codex 脱敏检查 Skill：在 GitHub 上传、Push、PR 或发布前自动提醒并检查敏感信息。"
+  default_prompt: "使用 $document-desensitization-check 在上传 GitHub 前确认是否需要脱敏，并检查待上传内容。"
+
+policy:
+  allow_implicit_invocation: true
